@@ -19,8 +19,8 @@ It’s not meant to be a universal distro, just _my personal flow_ — but if yo
 ## Components Used
 
 - **AI Completion**: [copilot.vim](https://github.com/github/copilot.vim)
-- **Auto Completion**: [blink.cmp](https://github.com/saghen/blink.cmp), [LuaSnip](https://github.com/L3MON4D3/LuaSnip), [friendly-snippets](https://github.com/rafamadriz/friendly-snippets)
-- **Auto Pairs**: [mini.pairs](https://github.com/nvim-mini/mini.pairs)
+- **Auto Completion**: [blink.cmp](https://github.com/saghen/blink.cmp)
+- **Auto Pairs**: [windwp/nvim-autopairs](https://github.com/windwp/nvim-autopairs)
 - **Bufferline**: [bufferline.nvim](https://github.com/akinsho/bufferline.nvim)
 - **Colorscheme**: [nightfox.nvim](https://github.com/EdenEast/nightfox.nvim)
 - **Comment**: [mini.comment](https://github.com/nvim-mini/mini.comment), [nvim-ts-context-commentstring](https://github.com/JoosepAlviste/nvim-ts-context-commentstring)
@@ -93,10 +93,12 @@ Not much, showing preview from [my own source](https://github.com/RakibulHasanRa
 This config includes multiple search and replace options for different use cases:
 
 ### **Advanced Search & Replace (grug-far.nvim)**
+
 - **`<leader>sr`** - Global search and replace across project (VS Code-like interface)
 - **`<leader>sw`** - Search and replace current word across project
 
 Features:
+
 - Live preview of changes
 - File filtering with include/exclude patterns
 - Regex support
@@ -104,9 +106,11 @@ Features:
 - Easy undo/redo
 
 ### **Built-in Search & Replace**
+
 - **`<leader>fs`** - Simple word substitution in current file (Vim's `%s` command)
 
 ### **Snacks Picker**
+
 - **`<leader>ff`** - Find files (with image preview)
 - **`<leader>fg`** - Live grep across project
 
