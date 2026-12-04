@@ -1,6 +1,14 @@
 #! /bin/bash
 
+set -ex
+
+# install deps first
+pnpm add -g @biomejs/biome vscode-langservers-extracted pyright @tailwindcss/language-server typescript typescript-language-server cspell-lsp markdownlint-cli
+paru -Sy --noconfirm --needed pnpm clang lua-language-server stylua ruff google-java-format checkstyle-bin
+
+# I really don't care about existing shit
 rm -rfv ~/.config/nvim ~/.local/share/nvim
+
 mkdir -p ~/.config/nvim
 tar --exclude '.git' \
 	--exclude install.sh \
@@ -9,4 +17,3 @@ tar --exclude '.git' \
 	--exclude LICENSE.md \
 	--exclude .gitignore \
 	-cf - . | tar --verbose -C ~/.config/nvim -xf -
-echo "Installed nvim config to ~/.config/nvim"

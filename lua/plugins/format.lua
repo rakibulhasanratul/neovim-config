@@ -8,7 +8,7 @@ return {
 				require("conform").format({ async = true, lsp_fallback = true })
 			end,
 			mode = { "n", "v" },
-			desc = "Format",
+			desc = "[C]ode [F]ormat",
 		},
 	},
 
@@ -32,22 +32,6 @@ return {
 				timeout_ms = 500,
 				lsp_fallback = true,
 			},
-		})
-
-		-- Install formatters via Mason
-		vim.api.nvim_create_autocmd("User", {
-			pattern = "MasonToolsUpdateCompleted",
-			callback = function()
-				vim.schedule(function()
-					local registry = require("mason-registry")
-					local formatters = { "ruff", "stylua", "biome", "markdownlint", "clang-format" }
-					for _, formatter in ipairs(formatters) do
-						if not registry.is_installed(formatter) then
-							vim.cmd("MasonInstall " .. formatter)
-						end
-					end
-				end)
-			end,
 		})
 	end,
 }
