@@ -51,16 +51,6 @@ return {
 		},
 		config = function(_, opts)
 			require("snacks").setup(opts)
-
-			-- Diffview integration: press <C-d> in lazygit terminal to open Diffview
-			vim.api.nvim_create_autocmd("BufEnter", {
-				pattern = "lazygit",
-				callback = function()
-					vim.keymap.set("t", "<C-d>", function()
-						vim.cmd("DiffviewOpen")
-					end, { buffer = true, desc = "Open Diffview" })
-				end,
-			})
 		end,
 	},
 
@@ -103,12 +93,14 @@ return {
 					end, { expr = true, buffer = bufnr, desc = "Previous git hunk" })
 
 					-- Actions
-					map("n", "<leader>hs", gs.stage_hunk, { buffer = bufnr, desc = "Stage hunk" })
-					map("n", "<leader>hr", gs.reset_hunk, { buffer = bufnr, desc = "Reset hunk" })
-					map("n", "<leader>hp", gs.preview_hunk, { buffer = bufnr, desc = "Preview hunk" })
+					map("n", "<leader>hs", gs.stage_hunk, { buffer = bufnr, desc = "[H]unk [S]tage" })
+					map("n", "<leader>hr", gs.reset_hunk, { buffer = bufnr, desc = "[H]unk [R]eset" })
+					map("n", "<leader>hp", gs.preview_hunk, { buffer = bufnr, desc = "[H]unk [P]review" })
 					map("n", "<leader>hb", function()
 						gs.blame_line({ full = true })
-					end, { buffer = bufnr, desc = "Blame line" })
+					end, { buffer = bufnr, desc = "[H]unk [B]lame line" })
+					map("n", "<leader>gd", gs.diffthis, { buffer = bufnr, desc = "[G]it [D]iff this" })
+					map("n", "<leader>gD", "<cmd>diffoff!<cr>", { buffer = bufnr, desc = "[G]it [D]iff off" })
 				end,
 			})
 		end,
@@ -119,10 +111,10 @@ return {
 		version = "*",
 		event = { "BufReadPost", "BufNewFile" },
 		keys = {
-			{ "<leader>gco", "<cmd>GitConflictChooseOurs<cr>", desc = "Choose Ours" },
-			{ "<leader>gct", "<cmd>GitConflictChooseTheirs<cr>", desc = "Choose Theirs" },
-			{ "<leader>gcb", "<cmd>GitConflictChooseBoth<cr>", desc = "Choose Both" },
-			{ "<leader>gcn", "<cmd>GitConflictChooseNone<cr>", desc = "Choose None" },
+			{ "<leader>gco", "<cmd>GitConflictChooseOurs<cr>", desc = "[G]it [C]onflict Choose [O]urs" },
+			{ "<leader>gct", "<cmd>GitConflictChooseTheirs<cr>", desc = "[G]it [C]onflict Choose [T]heirs" },
+			{ "<leader>gcb", "<cmd>GitConflictChooseBoth<cr>", desc = "[G]it [C]onflict Choose [B]oth" },
+			{ "<leader>gcn", "<cmd>GitConflictChooseNone<cr>", desc = "[G]it [C]onflict Choose [N]one" },
 			{ "[x", "<cmd>GitConflictPrevConflict<cr>", desc = "Previous Conflict" },
 			{ "]x", "<cmd>GitConflictNextConflict<cr>", desc = "Next Conflict" },
 		},
@@ -133,28 +125,6 @@ return {
 				highlights = {
 					incoming = "DiffAdd",
 					current = "DiffText",
-				},
-			})
-		end,
-	},
-
-	-- Diffview: For file/repo history and merge visualization
-	{
-		"sindrets/diffview.nvim",
-		dependencies = "nvim-lua/plenary.nvim",
-		keys = {
-			{ "<leader>gd", "<cmd>DiffviewOpen<cr>", desc = "Open Diffview" },
-			{ "<leader>gD", "<cmd>DiffviewClose<cr>", desc = "Close Diffview" },
-			{ "<leader>gh", "<cmd>DiffviewFileHistory %<cr>", desc = "File History" },
-			{ "<leader>gH", "<cmd>DiffviewFileHistory<cr>", desc = "Repo History" },
-		},
-		config = function()
-			require("diffview").setup({
-				enhanced_diff_hl = true,
-				view = {
-					merge_tool = {
-						layout = "diff3_mixed", -- show base + theirs + ours
-					},
 				},
 			})
 		end,

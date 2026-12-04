@@ -30,11 +30,11 @@ It’s not meant to be a universal distro, just _my personal flow_ — but if yo
 - **Format**: [conform.nvim](https://github.com/stevearc/conform.nvim)
 - **Fuzzy Finder**: [snacks.nvim](https://github.com/folke/snacks.nvim) (picker)
 - **Global Search/Replace**: [grug-far.nvim](https://github.com/MagicDuck/grug-far.nvim) - VS Code-like search and replace with file filtering
-- **Git Integration**: [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim), [snacks.nvim](https://github.com/folke/snacks.nvim) (lazygit), [git-conflict.nvim](https://github.com/akinsho/git-conflict.nvim), [diffview.nvim](https://github.com/sindrets/diffview.nvim)
+- **Git Integration**: [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim), [snacks.nvim](https://github.com/folke/snacks.nvim) (lazygit), [git-conflict.nvim](https://github.com/akinsho/git-conflict.nvim)
 - **Icons**: [nvim-web-devicons](https://github.com/nvim-tree/nvim-web-devicons)
 - **Image Viewer**: [snacks.nvim](https://github.com/folke/snacks.nvim) (image plugin, Kitty graphics protocol)
 - **Indent Guides**: [snacks.nvim](https://github.com/folke/snacks.nvim) (built-in indent plugin)
-- **LSP Config**: [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig), [mason.nvim](https://github.com/williamboman/mason.nvim), [mason-lspconfig.nvim](https://github.com/williamboman/mason-lspconfig.nvim), [mason-tool-installer.nvim](https://github.com/WhoIsSethDaniel/mason-tool-installer.nvim), [fidget.nvim](https://github.com/j-hui/fidget.nvim), [blink.cmp](https://github.com/saghen/blink.cmp), [nvim-lsp-file-operations](https://github.com/antosha417/nvim-lsp-file-operations), [nvim-jdtls](https://github.com/mfussenegger/nvim-jdtls)
+- **LSP Config**: [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig), [fidget.nvim](https://github.com/j-hui/fidget.nvim), [blink.cmp](https://github.com/saghen/blink.cmp), [nvim-lsp-file-operations](https://github.com/antosha417/nvim-lsp-file-operations)
 - **Match Tag**: [vim-matchtag](https://github.com/leafOfTree/vim-matchtag)
 - **Navigation**: [mini.bracketed](https://github.com/nvim-mini/mini.bracketed)
 - **Statusline**: [lualine.nvim](https://github.com/nvim-lualine/lualine.nvim)
@@ -66,7 +66,7 @@ nvim
 - **Neovim 0.11+**
 - **Git**
 - **Nerd Font** (for icons)
-- _(Optional)_: Mason will handle most binary dependencies automatically — no system-wide installs needed 😉
+- **pnpm** & **paru** (for global/system-wide LSP servers and formatters installed via `install.sh`)
 
 ---
 
