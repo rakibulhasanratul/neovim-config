@@ -2,7 +2,6 @@ return {
 	-- Main LSP Configuration
 	"neovim/nvim-lspconfig",
 	dependencies = {
-		{ "j-hui/fidget.nvim", opts = {} },
 		"saghen/blink.cmp",
 		"folke/snacks.nvim",
 		-- LSP file operations support

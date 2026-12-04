@@ -26,7 +26,7 @@ It’s not meant to be a universal distro, just _my personal flow_ — but if yo
 - **Comment**: [mini.comment](https://github.com/nvim-mini/mini.comment), [nvim-ts-context-commentstring](https://github.com/JoosepAlviste/nvim-ts-context-commentstring)
 - **Diagnostics**: [trouble.nvim](https://github.com/folke/trouble.nvim)
 - **Emmet**: [emmet-vim](https://github.com/mattn/emmet-vim)
-- **File Explorer**: [neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim), [plenary.nvim](https://github.com/nvim-lua/plenary.nvim), [nui.nvim](https://github.com/MunifTanjim/nui.nvim), [nvim-web-devicons](https://github.com/nvim-tree/nvim-web-devicons)
+- **File Explorer**: [snacks.nvim](https://github.com/folke/snacks.nvim) (explorer)
 - **Format**: [conform.nvim](https://github.com/stevearc/conform.nvim)
 - **Fuzzy Finder**: [snacks.nvim](https://github.com/folke/snacks.nvim) (picker)
 - **Global Search/Replace**: [grug-far.nvim](https://github.com/MagicDuck/grug-far.nvim) - VS Code-like search and replace with file filtering
@@ -34,7 +34,7 @@ It’s not meant to be a universal distro, just _my personal flow_ — but if yo
 - **Icons**: [nvim-web-devicons](https://github.com/nvim-tree/nvim-web-devicons)
 - **Image Viewer**: [snacks.nvim](https://github.com/folke/snacks.nvim) (image plugin, Kitty graphics protocol)
 - **Indent Guides**: [snacks.nvim](https://github.com/folke/snacks.nvim) (built-in indent plugin)
-- **LSP Config**: [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig), [fidget.nvim](https://github.com/j-hui/fidget.nvim), [blink.cmp](https://github.com/saghen/blink.cmp), [nvim-lsp-file-operations](https://github.com/antosha417/nvim-lsp-file-operations)
+- **LSP Config**: [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig), [blink.cmp](https://github.com/saghen/blink.cmp), [nvim-lsp-file-operations](https://github.com/antosha417/nvim-lsp-file-operations)
 - **Match Tag**: [vim-matchtag](https://github.com/leafOfTree/vim-matchtag)
 - **Navigation**: [mini.bracketed](https://github.com/nvim-mini/mini.bracketed)
 - **Statusline**: [lualine.nvim](https://github.com/nvim-lualine/lualine.nvim)
@@ -44,7 +44,7 @@ It’s not meant to be a universal distro, just _my personal flow_ — but if yo
 - **Text Objects**: [mini.ai](https://github.com/nvim-mini/mini.ai)
 - **Todo Comments**: [todo-comments.nvim](https://github.com/folke/todo-comments.nvim),
 - **TS Auto Tag**: [nvim-ts-autotag](https://github.com/windwp/nvim-ts-autotag)
-- **UI Components**: [noice.nvim](https://github.com/folke/noice.nvim), [nui.nvim](https://github.com/MunifTanjim/nui.nvim), [snacks.nvim](https://github.com/folke/snacks.nvim)
+- **UI Components**: [noice.nvim](https://github.com/folke/noice.nvim), [nui.nvim](https://github.com/MunifTanjim/nui.nvim), [snacks.nvim](https://github.com/folke/snacks.nvim) (notifier, terminal, scratch, words, dim, scroll)
 - **Undo Tree**: Built-in undotree (Neovim 0.12+)
 - **Dashboard**: [snacks.nvim](https://github.com/folke/snacks.nvim)
 - **Which Key**: [which-key.nvim](https://github.com/folke/which-key.nvim)

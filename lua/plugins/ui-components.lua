@@ -5,7 +5,7 @@ return {
 		lazy = false,
 		---@type snacks.Config
 		opts = {
-			terminal = {},
+			terminal = { enabled = true },
 			scratch = {
 				autowrite = true,
 				filekey = {
@@ -14,8 +14,10 @@ return {
 					count = true,
 				},
 			},
-			toggle = {},
-			input = {},
+			toggle = { enabled = true },
+			input = { enabled = true },
+			dim = { enabled = true },
+			scroll = { enabled = true },
 			notifier = {
 				enabled = true,
 				timeout = 3000,
