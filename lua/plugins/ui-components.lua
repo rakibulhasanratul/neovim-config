@@ -117,9 +117,9 @@ return {
 			"MunifTanjim/nui.nvim",
 		},
 		keys = {
-			{ "<leader>nl", "<cmd>NoiceLog<cr>", desc = "Noice Log" },
-			{ "<leader>nh", "<cmd>NoiceHistory<cr>", desc = "Noice History" },
-			{ "<leader>nd", "<cmd>NoiceDismiss<cr>", desc = "Dismiss Notifications" },
+			{ "<leader>nl", "<cmd>NoiceLog<cr>", desc = "[N]oice [L]og" },
+			{ "<leader>nh", "<cmd>NoiceHistory<cr>", desc = "[N]oice [H]istory" },
+			{ "<leader>nd", "<cmd>NoiceDismiss<cr>", desc = "[N]oice [D]ismiss Notifications" },
 		},
 		config = function()
 			require("noice").setup({

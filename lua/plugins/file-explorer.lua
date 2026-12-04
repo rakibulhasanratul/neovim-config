@@ -31,7 +31,7 @@ return {
 					vim.cmd("Neotree reveal")
 				end
 			end,
-			desc = "Toggle file explorer",
+			desc = "Toggle file [E]xplorer",
 		},
 	},
 	config = function()

@@ -7,11 +7,11 @@ map("n", "<C-k>", "<C-w>k", { desc = "Move to top window" })
 map("n", "<C-l>", "<C-w>l", { desc = "Move to right window" })
 
 -- splits shortcurts
-map("n", "<leader>sv", "<C-w>v<C-w>l", { desc = "Split vertically and move right" })
-map("n", "<leader>sh", "<C-w>s<C-w>j", { desc = "Split horizontally and move down" })
-map("n", "<leader>se", "<C-w>=", { desc = "Make splits equal size" })
-map("n", "<leader>sx", "<cmd>close<CR>", { desc = "Close current split" })
-map("n", "<leader>so", "<cmd>only<CR>", { desc = "Close other splits" })
+map("n", "<leader>sv", "<C-w>v<C-w>l", { desc = "[S]plit [V]ertically and move right" })
+map("n", "<leader>sh", "<C-w>s<C-w>j", { desc = "[S]plit [H]orizontally and move down" })
+map("n", "<leader>se", "<C-w>=", { desc = "[S]plits [E]qual size" })
+map("n", "<leader>sx", "<cmd>close<CR>", { desc = "[S]plit Close (e[x]it)" })
+map("n", "<leader>so", "<cmd>only<CR>", { desc = "[S]plit Keep [O]nly current" })
 
 -- Resize windows with arrows
 map("n", "<C-Up>", ":resize +2<CR>", { desc = "Increase window height" })
@@ -35,14 +35,14 @@ map("n", "n", "nzzzv", { desc = "Next search result (centered)" })
 map("n", "N", "Nzzzv", { desc = "Previous search result (centered)" })
 
 -- Paste over without losing yank (legendary remap)
-map("x", "<leader>p", [["_dP]], { desc = "Paste without yanking" })
+map("x", "<leader>p", [["_dP]], { desc = "[P]aste without yanking" })
 
 -- Yank to system clipboard only when using <leader>y / Y
-map({ "n", "v" }, "<leader>y", [["+y]], { desc = "Yank to system clipboard" })
-map("n", "<leader>Y", [["+Y]], { desc = "Yank line to system clipboard" })
+map({ "n", "v" }, "<leader>y", [["+y]], { desc = "[Y]ank to system clipboard" })
+map("n", "<leader>Y", [["+Y]], { desc = "[Y]ank line to system clipboard" })
 
 -- Delete without affecting yank register
-map({ "n", "v" }, "<leader>d", [["_d]], { desc = "Delete to black hole" })
+map({ "n", "v" }, "<leader>d", [["_d]], { desc = "[D]elete to black hole" })
 
 -- Disable Q (Ex mode)
 map("n", "Q", "<nop>", { desc = "Disabled Ex mode" })
@@ -56,20 +56,20 @@ map(
 )
 
 -- Make current file executable
-map("n", "<leader>mx", "<cmd>!chmod +x %<CR>", { silent = true, desc = "Make file executable" })
+map("n", "<leader>mx", "<cmd>!chmod +x %<CR>", { silent = true, desc = "[M]ake file e[x]ecutable" })
 
 -- Re-indent a paragraph and return
 map("n", "=ap", "ma=ap'a", { desc = "Re-indent paragraph" })
 
 -- Quick save
-map("n", "<leader>w", ":w<CR>", { desc = "Save file" })
+map("n", "<leader>w", ":w<CR>", { desc = "[W]rite (save) file" })
 
 -- Clear search highlighting
 map("n", "<Esc>", ":noh<CR>", { desc = "Clear search highlighting" })
 
 -- Quick quit
-map("n", "<leader>q", ":q<CR>", { desc = "Quit" })
-map("n", "<leader>Q", ":qa!<CR>", { desc = "Quit all without saving" })
+map("n", "<leader>q", ":q<CR>", { desc = "[Q]uit" })
+map("n", "<leader>Q", ":qa!<CR>", { desc = "[Q]uit all without saving" })
 
 -- Terminal mode: Esc twice to exit to Normal mode
 map("t", "<Esc><Esc>", [[<C-\><C-N>]], { noremap = true, silent = true })
@@ -78,7 +78,7 @@ map("t", "<Esc><Esc>", [[<C-\><C-N>]], { noremap = true, silent = true })
 map("n", "<leader>u", function()
 	vim.cmd.packadd("nvim.undotree")
 	require("undotree").open()
-end, { desc = "Toggle Undo Tree" })
+end, { desc = "Toggle [U]ndo Tree" })
 
 -- Incremental selection (Neovim 0.12 built-in)
 map("n", "<CR>", "van", { remap = true, desc = "Incremental selection: select" })

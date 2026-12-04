@@ -8,21 +8,21 @@ return {
 			function()
 				Snacks.picker.todo_comments()
 			end,
-			desc = "Find TODOs",
+			desc = "[F]ind [T]ODOs",
 		},
 		{
 			"]t",
 			function()
 				require("todo-comments").jump_next()
 			end,
-			desc = "Next TODO",
+			desc = "Next [T]ODO",
 		},
 		{
 			"[t",
 			function()
 				require("todo-comments").jump_prev()
 			end,
-			desc = "Previous TODO",
+			desc = "Previous [T]ODO",
 		},
 	},
 	config = function()
