@@ -6,6 +6,7 @@ local lua_library = {
 	"${3rd}/luv/library",
 	"${3rd}/busted/library",
 }
+
 if vim.fn.isdirectory("/usr/share/hypr/stubs") == 1 then
 	table.insert(lua_library, "/usr/share/hypr/stubs")
 end

@@ -4,9 +4,6 @@ return {
 		explorer = { enabled = true },
 		picker = {
 			sources = {
-				files = {
-					cmd = "rg",
-				},
 				explorer = {
 					hidden = true,
 					ignored = true,

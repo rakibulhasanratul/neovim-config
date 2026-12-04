@@ -21,7 +21,6 @@ It’s not meant to be a universal distro, just _my personal flow_ — but if yo
 - **AI Completion**: [copilot.vim](https://github.com/github/copilot.vim)
 - **Auto Completion**: [blink.cmp](https://github.com/saghen/blink.cmp)
 - **Auto Pairs**: [windwp/nvim-autopairs](https://github.com/windwp/nvim-autopairs)
-- **Bufferline**: [bufferline.nvim](https://github.com/akinsho/bufferline.nvim)
 - **Colorscheme**: [nightfox.nvim](https://github.com/EdenEast/nightfox.nvim)
 - **Comment**: [mini.comment](https://github.com/nvim-mini/mini.comment), [nvim-ts-context-commentstring](https://github.com/JoosepAlviste/nvim-ts-context-commentstring)
 - **Diagnostics**: [trouble.nvim](https://github.com/folke/trouble.nvim)
