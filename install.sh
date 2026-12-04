@@ -16,4 +16,5 @@ tar --exclude '.git' \
 	--exclude preview.png \
 	--exclude LICENSE.md \
 	--exclude .gitignore \
+	--exclude '*.log' \
 	-cf - . | tar --verbose -C ~/.config/nvim -xf -
