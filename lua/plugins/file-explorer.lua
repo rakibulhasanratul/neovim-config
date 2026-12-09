@@ -17,7 +17,6 @@ return {
 					layout = {
 						layout = {
 							position = "right",
-							width = 50,
 						},
 					},
 				},
